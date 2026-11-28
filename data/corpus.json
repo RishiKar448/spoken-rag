@@ -1,0 +1,32 @@
+[
+  {
+    "episode_id": "mit6006f11-01",
+    "title": "MIT6.006F11, lecture 1",
+    "show": "MIT6.006F11",
+    "media_url": "https://archive.org/download/MIT6.006F11/MIT6_006F11_lec01_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.006F11",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT6.006F11. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit6006f11-02",
+    "title": "MIT6.006F11, lecture 2",
+    "show": "MIT6.006F11",
+    "media_url": "https://archive.org/download/MIT6.006F11/MIT6_006F11_lec02_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.006F11",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT6.006F11. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit6006f11-03",
+    "title": "MIT6.006F11, lecture 3",
+    "show": "MIT6.006F11",
+    "media_url": "https://archive.org/download/MIT6.006F11/MIT6_006F11_lec03_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.006F11",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT6.006F11. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  }
+]

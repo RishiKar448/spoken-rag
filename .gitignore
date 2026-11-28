@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ruff_cache/
+
+# Large or regenerable data. corpus.json and eval sets are tracked; media, audio and derived files are not.
+data/media/
+data/audio/
+data/transcripts/
+data/chunks/
+models/
