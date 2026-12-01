@@ -7,10 +7,10 @@ hardware, so anyone can rerun it. Numbers in README or on the resume must come f
 
 | Date | Commit | Episode(s) | Audio | Stage | Speed (x real time) | Hardware |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | cefbd2c | mit6006f11-02 | 48.9 min | ASR, faster-whisper large-v3-turbo, int8_float16, batch 8, word timestamps (model already cached; load 8.2 s, not counted) | 52.0x | RTX 4050 Laptop 6 GB |
-| 2026-12-01 | see git log, "slides" commit | mit60001f16-01 | 43.1 min | same ASR settings (model load 15.3 s, not counted) | 66.6x | RTX 4050 Laptop 6 GB |
-| 2026-12-01 | see git log, "slides" commit | mit60001f16-01 | 43.1 min video, 480x360 | slide detection: OpenCV frame sampling at 1 fps (2,584 frames) + signatures + slide classifier | 326x (7.9 s) | i7 CPU, 20 threads |
-| 2026-12-01 | see git log, "slides" commit | mit60001f16-01 | 44 keyframes | OCR, RapidOCR (PP-OCR ONNX models) on CPU, 2x upscale | 109.4 s total, about 2.5 s/slide | i7 CPU |
+| 2026-11-25 | 4b2964d | mit6006f11-02 | 48.9 min | ASR, faster-whisper large-v3-turbo, int8_float16, batch 8, word timestamps (model already cached; load 8.2 s, not counted) | 52.0x | RTX 4050 Laptop 6 GB |
+| 2026-12-01 | fc409e7 | mit60001f16-01 | 43.1 min | same ASR settings (model load 15.3 s, not counted) | 66.6x | RTX 4050 Laptop 6 GB |
+| 2026-12-01 | fc409e7 | mit60001f16-01 | 43.1 min video, 480x360 | slide detection: OpenCV frame sampling at 1 fps (2,584 frames) + signatures + slide classifier | 326x (7.9 s) | i7 CPU, 20 threads |
+| 2026-12-01 | fc409e7 | mit60001f16-01 | 44 keyframes | OCR, RapidOCR (PP-OCR ONNX models) on CPU, 2x upscale | 109.4 s total, about 2.5 s/slide | i7 CPU |
 
 Commands: `uv run spokenrag ingest mit6006f11-02 --no-diarize`, `uv run spokenrag ingest mit60001f16-01 --no-diarize`,
 `uv run spokenrag slides mit60001f16-01`. On the first ASR run (mit6006f11-01) the model download happened inside the
