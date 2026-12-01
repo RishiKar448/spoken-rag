@@ -35,11 +35,12 @@ with YouTube" repos are common. This project competes on what those don't publis
 - **Rishi has to be able to explain every part of this in an interview.** Prefer plain Python over
   frameworks (no LangChain or LlamaIndex). Keep code small and readable. Log every non-obvious
   choice in DECISIONS.md with the alternative considered.
-- **The repo is local only (Rishi's decision, 2026-11-28).** Commit locally after each working,
-  tested step, with a real message, so the history shows the actual progression. Never add a remote
-  or push without asking. **Never** put this project in a company repo; it is Rishi's personal portfolio work. This repo's git identity
-  is set locally to his personal email; the global identity is a work account, which must not
-  author commits here.
+- **The repo is public on GitHub under Rishi's personal account** (he asked to publish it on
+  2026-12-01; it was local-only before). Commit after each working, tested step, with a real message,
+  so the history shows the actual progression. Ask before pushing. **Never** put this project in a
+  company repo, and never commit employer names, data or keys: it is public. This repo's git identity
+  is set locally to his personal email; the global identity is a work account, which must not author
+  commits here.
 - Logs to keep current: `docs/PROGRESS.md` (session log, updated every session), `docs/DECISIONS.md`
   (each non-obvious choice), `docs/RESULTS.md` (measured numbers only), and the git history.
 - Keep scope tight. GraphRAG, ColBERT and VLM captioning stay stretch goals until an ablation shows

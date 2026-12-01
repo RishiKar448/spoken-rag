@@ -34,6 +34,7 @@ class Chunk(BaseModel):
     speakers: list[str]
     text: str
     n_words: int
+    slide_text: str = ""  # OCR text of slides on screen while this chunk was spoken (lecture video only)
 
 
 class Episode(BaseModel):

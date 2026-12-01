@@ -28,5 +28,125 @@
     "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
     "attribution": "MIT6.006F11. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
     "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-01",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 1",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-02",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 2",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_02_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-03",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 3",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_03_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-04",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 4",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_04_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-05",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 5",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_05_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-06",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 6",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_06_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-07",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 7",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_07_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-08",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 8",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_08_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-09",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 9",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_09_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-10",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 10",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_10_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-11",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 11",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_11_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
+  },
+  {
+    "episode_id": "mit60001f16-12",
+    "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016, lecture 12",
+    "show": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016",
+    "media_url": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_12_300k.mp4",
+    "page_url": "https://archive.org/details/MIT6.0001F16",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016. MIT OpenCourseWare, https://ocw.mit.edu. License: http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "kind": "lecture"
   }
 ]

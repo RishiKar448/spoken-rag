@@ -17,6 +17,16 @@ def load_corpus() -> list[Episode]:
     return [Episode(**e) for e in json.loads(config.CORPUS.read_text(encoding="utf-8"))]
 
 
+def extract_slides(ep: Episode, log=print) -> Path:
+    """Detects and OCRs the slides in an episode's video, then re-chunks it so chunks carry slide text."""
+    from .slides import extract
+    media = audio.download(ep.media_url, config.MEDIA / f"{ep.episode_id}{Path(ep.media_url).suffix or '.bin'}")
+    out = config.SLIDES / ep.episode_id
+    slides = extract(media, out, log=lambda m: log(f"{ep.episode_id}: {m}"))
+    (out / "slides.json").write_text(json.dumps([s.model_dump() for s in slides], indent=2), encoding="utf-8")
+    return ingest(ep, diarize=False, log=log)  # transcript is cached, so this only re-chunks
+
+
 def ingest(ep: Episode, diarize: bool = True, log=print) -> Path:
     tr_path = config.TRANSCRIPTS / f"{ep.episode_id}.json"
     if not tr_path.exists():
@@ -46,6 +56,12 @@ def ingest(ep: Episode, diarize: bool = True, log=print) -> Path:
 
     tr = Transcript.model_validate_json(tr_path.read_text(encoding="utf-8"))
     chunks = chunk_transcript(tr, ChunkParams())
+    slides_path = config.SLIDES / ep.episode_id / "slides.json"
+    if slides_path.exists():
+        from .slides import Slide, slide_text_for
+        slides = [Slide(**s) for s in json.loads(slides_path.read_text(encoding="utf-8"))]
+        chunks = [c.model_copy(update={"slide_text": slide_text_for(c.start, c.end, slides)}) for c in chunks]
+        log(f"{ep.episode_id}: {sum(bool(c.slide_text) for c in chunks)}/{len(chunks)} chunks have slide text")
     config.CHUNKS.mkdir(parents=True, exist_ok=True)
     out = config.CHUNKS / f"{ep.episode_id}.jsonl"
     out.write_text("".join(c.model_dump_json() + "\n" for c in chunks), encoding="utf-8")

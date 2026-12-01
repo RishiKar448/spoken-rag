@@ -2,6 +2,33 @@
 
 Newest session first. Each entry covers what was done, what was measured, what's next and any blockers.
 
+## 2026-12-01: session 2 (M1b lecture slide vision; published on GitHub)
+
+**Why now:** Rishi is applying to a computer-vision role (AI Vision & Implementation Engineer: Python,
+OpenCV, ONNX). The planned slide-OCR stage was moved from stretch into the core so the project has a
+real, measured CV component. **Rishi asked to publish the repo on GitHub** (public, his personal
+account), which replaces the earlier local-only decision.
+
+**Done**
+- `slides.py`: OpenCV frame sampling, blurred-signature cut detection, slide vs camera-shot classifier,
+  repeat merging, two-pass keyframe extraction, RapidOCR (PP-OCR ONNX) with 2x upscale. Chunks carry
+  `slide_text`. CLI: `spokenrag slides <id>`. 5 new unit tests (17 total), ruff clean.
+- Corpus: added MIT 6.0001 Fall 2016 (12 lectures, slide-based). Fixed a corpus bug where exercise clips
+  shared a lecture's id (dedup within a batch).
+- Ingested 6.0001 lecture 1 (66.6x real-time ASR) and ran slides on it.
+- Removed employer and company-repo names from the docs and from the earlier commits before publishing.
+
+**Measured (RESULTS.md):** on 6.0001 L1, 30 of 34 deck slides recovered (88%), 0 false detections
+among 44 keyframes, sampling at 326x real time, OCR about 2.5 s per slide on CPU. That's one lecture,
+tuned on the same lecture, so these are development numbers.
+
+**Next steps (CV track)**
+1. Hand-label slide changes on 2 more 6.0001 lectures; report detection P/R held out from tuning.
+2. Check why p3-5 and p30 were missed (were they on screen at all?).
+3. OCR CER against each deck PDF's text layer; English PP-OCR recognition model; compare with Tesseract
+   and a small VLM; GPU ONNX Runtime timing.
+4. Then continue the main track: diarization (needs HF_TOKEN), WER against OCW transcript PDFs, M2.
+
 ## 2026-11-28: housekeeping
 - Rishi decided to keep the project **local only** for now: no GitHub remote. Local git commits are the
   history. Don't use any company repo; this is personal work.

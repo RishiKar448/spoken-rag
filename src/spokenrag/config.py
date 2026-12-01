@@ -13,6 +13,7 @@ MEDIA = DATA / "media"            # downloaded source files (gitignored)
 AUDIO = DATA / "audio"            # 16 kHz mono WAV (gitignored)
 TRANSCRIPTS = DATA / "transcripts"  # one JSON per episode
 CHUNKS = DATA / "chunks"          # one JSONL per episode
+SLIDES = DATA / "slides"          # per episode: slides.json + keyframe JPEGs
 
 ASR_MODEL = os.getenv("ASR_MODEL", "large-v3-turbo")
 ASR_COMPUTE = os.getenv("ASR_COMPUTE", "int8_float16")

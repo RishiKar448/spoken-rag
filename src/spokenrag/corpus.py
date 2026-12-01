@@ -37,10 +37,18 @@ def archive_episodes(item: str, match: str = "", limit: int | None = None) -> li
 
 
 def add(eps: list[Episode]) -> int:
-    """Appends episodes not already in the corpus; returns how many were added."""
+    """Appends episodes whose id isn't in the corpus yet; returns how many were added.
+
+    The first episode with a given id wins. Files are sorted by name, so "Lecture_01_300k.mp4" comes
+    before its "Lecture_01_exercise_01" clips, which share the lecture number and are dropped.
+    """
     existing = json.loads(config.CORPUS.read_text(encoding="utf-8")) if config.CORPUS.exists() else []
     ids = {e["episode_id"] for e in existing}
-    new = [e.model_dump() for e in eps if e.episode_id not in ids]
+    new = []
+    for e in eps:
+        if e.episode_id not in ids:
+            ids.add(e.episode_id)
+            new.append(e.model_dump())
     config.CORPUS.parent.mkdir(parents=True, exist_ok=True)
     config.CORPUS.write_text(json.dumps(existing + new, indent=2) + "\n", encoding="utf-8")
     return len(new)

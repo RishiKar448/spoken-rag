@@ -41,3 +41,28 @@ sources too (still to be found; see PLAN M1).
 ## 2026-11-17: uv-managed Python 3.12 venv, torch 2.8 cu128
 The system Python 3.13 has a half-installed faster-whisper (no ctranslate2). A locked project env makes
 the build reproducible for anyone cloning the repo. 3.12 has the widest wheel coverage for the speech stack.
+
+## 2026-12-01: lecture slide vision moved into the core (was a stretch goal)
+**Why:** many lecture questions are about what was on the slide (code, definitions, formulas), and
+slide text also covers ASR errors on technical terms. It adds a computer-vision component that can be
+measured on its own (detection recall against OCW's slide PDFs, OCR error rate).
+
+**Detection: frame differencing on small blurred signatures, not PySceneDetect.** Each sampled frame
+(1 fps) becomes a 160x90 blurred grayscale image; a cut is a mean absolute difference above 6 (0-255);
+a slide must stay stable 3 s or more. This is about 40 lines, and it's tunable and testable without
+video. PySceneDetect's content detector is the alternative to compare against if recall disappoints.
+**Slide vs camera shot:** a frame counts as a slide if 45% or more of its pixels are bright and
+unsaturated (white slide background). That's crude but measured: 0 camera shots were let through on
+lecture 1. It will fail on dark-themed decks; the fix then is a small classifier trained on labelled keyframes.
+**Repeats:** a slide shown again right after a cut-away to the lecturer merges into the same slide
+(its `appearances` list keeps every time range), so chunks get its text whenever it was on screen.
+**Two passes over the video:** pass 1 keeps only signatures; pass 2 seeks back to the few keyframes.
+Keeping every frame would be about 2 GB per lecture.
+
+**OCR: RapidOCR (PP-OCR detection + recognition as ONNX models on ONNX Runtime).** This runs on CPU
+with no PaddlePaddle install (painful on Windows). The alternatives were Tesseract (weaker on
+low-resolution slides) and a small VLM (better on layout, much slower); both are planned as an
+accuracy-vs-latency comparison. Videos are 480x360, so keyframes are upscaled 2x (bicubic) before OCR.
+On one slide this took OCR from 1.7 s to 2.6 s and restored most dropped word spaces. Known
+issue: the default recognizer is trained mainly on Chinese and still drops some English spaces; try an English
+PP-OCR recognition model next.
