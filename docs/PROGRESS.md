@@ -6,8 +6,8 @@ Newest session first. Each entry covers what was done, what was measured, what's
 
 **Why now:** Rishi is applying to a computer-vision role (AI Vision & Implementation Engineer: Python,
 OpenCV, ONNX). The planned slide-OCR stage was moved from stretch into the core so the project has a
-real, measured CV component. **Rishi asked to publish the repo on GitHub** (public, his personal
-account), which replaces the earlier local-only decision.
+real, measured CV component. **Rishi asked to publish the repo on GitHub** (public, personal account
+RishiKar448, not rishikar2222), which replaces the earlier local-only decision.
 
 **Done**
 - `slides.py`: OpenCV frame sampling, blurred-signature cut detection, slide vs camera-shot classifier,
