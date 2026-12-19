@@ -3,265 +3,834 @@
   "id": "L01-1",
   "split": "dev",
   "question": "What's the difference between declarative and imperative knowledge?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-01",
+    "start": 514.7,
+    "end": 550.5
+   },
+   {
+    "episode": "mit60001f16-01",
+    "start": 586.9,
+    "end": 620.8
+   },
+   {
+    "episode": "mit60001f16-01",
+    "start": 743.8,
+    "end": 778.1
+   }
+  ]
  },
  {
   "id": "L01-2",
   "split": "dev",
   "question": "What can a stored program computer do that a fixed program machine can't?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-01",
+    "start": 968.6,
+    "end": 998.9
+   }
+  ]
  },
  {
   "id": "L01-3",
   "split": "dev",
   "question": "How is a syntax error different from a program that runs but means the wrong thing?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-01",
+    "start": 1609.0,
+    "end": 1646.8
+   },
+   {
+    "episode": "mit60001f16-01",
+    "start": 1665.8,
+    "end": 1711.2
+   }
+  ]
  },
  {
   "id": "L01-4",
   "split": "dev",
   "question": "What happens to the old value when I assign a new value to a variable?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-01",
+    "start": 2474.4,
+    "end": 2507.8
+   }
+  ]
  },
  {
   "id": "L02-1",
   "split": "test",
   "question": "How does Python know which lines belong inside an if block?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-02",
+    "start": 1221.2,
+    "end": 1256.4
+   },
+   {
+    "episode": "mit60001f16-02",
+    "start": 1430.9,
+    "end": 1469.6
+   }
+  ]
  },
  {
   "id": "L02-2",
   "split": "test",
   "question": "When should I pick a while loop over a for loop?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-02",
+    "start": 1884.2,
+    "end": 1918.2
+   },
+   {
+    "episode": "mit60001f16-02",
+    "start": 2516.7,
+    "end": 2552.1
+   },
+   {
+    "episode": "mit60001f16-02",
+    "start": 2547.3,
+    "end": 2575.9
+   }
+  ]
  },
  {
   "id": "L02-3",
   "split": "test",
   "question": "What does the break statement do inside nested loops?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-02",
+    "start": 2450.8,
+    "end": 2488.2
+   },
+   {
+    "episode": "mit60001f16-02",
+    "start": 2488.5,
+    "end": 2527.6
+   }
+  ]
  },
  {
   "id": "L02-4",
   "split": "test",
   "question": "How do I get text typed by the user and turn it into a number?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-02",
+    "start": 703.1,
+    "end": 740.0
+   }
+  ]
  },
  {
   "id": "L03-1",
   "split": "dev",
   "question": "Can I change a single letter of a string in place?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-03",
+    "start": 696.0,
+    "end": 727.5
+   }
+  ]
  },
  {
   "id": "L03-2",
   "split": "dev",
   "question": "How does guess and check find a cube root?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-03",
+    "start": 1369.2,
+    "end": 1400.6
+   },
+   {
+    "episode": "mit60001f16-03",
+    "start": 1409.7,
+    "end": 1444.1
+   },
+   {
+    "episode": "mit60001f16-03",
+    "start": 1500.6,
+    "end": 1538.5
+   }
+  ]
  },
  {
   "id": "L03-3",
   "split": "dev",
   "question": "Why might an approximation loop skip past the answer and never stop?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-03",
+    "start": 1991.98,
+    "end": 2055.77
+   },
+   {
+    "episode": "mit60001f16-03",
+    "start": 2056.1,
+    "end": 2087.2
+   }
+  ]
  },
  {
   "id": "L03-4",
   "split": "dev",
   "question": "Why is halving the search range so much faster than stepping through guesses?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-03",
+    "start": 2349.6,
+    "end": 2397.4
+   },
+   {
+    "episode": "mit60001f16-03",
+    "start": 2554.2,
+    "end": 2584.2
+   }
+  ]
  },
  {
   "id": "L04-1",
   "split": "test",
   "question": "What is the projector analogy for hiding implementation details?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-04",
+    "start": 312.4,
+    "end": 343.8
+   },
+   {
+    "episode": "mit60001f16-04",
+    "start": 339.9,
+    "end": 368.0
+   },
+   {
+    "episode": "mit60001f16-04",
+    "start": 543.8,
+    "end": 570.6
+   }
+  ]
  },
  {
   "id": "L04-2",
   "split": "test",
   "question": "What does a function give back if I forget the return statement?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-04",
+    "start": 1239.0,
+    "end": 1273.2
+   },
+   {
+    "episode": "mit60001f16-04",
+    "start": 1355.99,
+    "end": 1417.79
+   }
+  ]
  },
  {
   "id": "L04-3",
   "split": "test",
   "question": "What is a docstring or specification for?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-04",
+    "start": 564.3,
+    "end": 589.4
+   },
+   {
+    "episode": "mit60001f16-04",
+    "start": 763.5,
+    "end": 799.1
+   }
+  ]
  },
  {
   "id": "L04-4",
   "split": "test",
   "question": "Can a function read a variable that was defined outside it?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-04",
+    "start": 1925.4,
+    "end": 1949.5
+   }
+  ]
  },
  {
   "id": "L05-1",
   "split": "dev",
   "question": "How can I swap two variables without a temporary one?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-05",
+    "start": 330.0,
+    "end": 359.6
+   }
+  ]
  },
  {
   "id": "L05-2",
   "split": "dev",
   "question": "If two names point to the same list, what happens when I change it through one of them?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-05",
+    "start": 1872.8,
+    "end": 1912.0
+   },
+   {
+    "episode": "mit60001f16-05",
+    "start": 2008.1,
+    "end": 2044.5
+   },
+   {
+    "episode": "mit60001f16-05",
+    "start": 2078.9,
+    "end": 2124.6
+   }
+  ]
  },
  {
   "id": "L05-3",
   "split": "dev",
   "question": "How do I make a separate copy of a list?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-05",
+    "start": 2125.0,
+    "end": 2167.4
+   }
+  ]
  },
  {
   "id": "L05-4",
   "split": "dev",
   "question": "Why is it dangerous to remove items from a list while looping over it?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-05",
+    "start": 2420.3,
+    "end": 2451.4
+   }
+  ]
  },
  {
   "id": "L06-1",
   "split": "test",
   "question": "How do you solve Towers of Hanoi?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-06",
+    "start": 1261.41,
+    "end": 1301.78
+   },
+   {
+    "episode": "mit60001f16-06",
+    "start": 1301.12,
+    "end": 1353.64
+   },
+   {
+    "episode": "mit60001f16-06",
+    "start": 1351.48,
+    "end": 1405.99
+   }
+  ]
  },
  {
   "id": "L06-2",
   "split": "test",
   "question": "Why does every recursive function need a base case?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-06",
+    "start": 240.0,
+    "end": 265.9
+   },
+   {
+    "episode": "mit60001f16-06",
+    "start": 296.4,
+    "end": 324.6
+   }
+  ]
  },
  {
   "id": "L06-3",
   "split": "test",
   "question": "What types are allowed as dictionary keys?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-06",
+    "start": 2388.6,
+    "end": 2414.9
+   }
+  ]
  },
  {
   "id": "L06-4",
   "split": "test",
   "question": "How can storing earlier results speed up Fibonacci?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-06",
+    "start": 2765.31,
+    "end": 2814.91
+   },
+   {
+    "episode": "mit60001f16-06",
+    "start": 2824.3,
+    "end": 2854.2
+   },
+   {
+    "episode": "mit60001f16-10",
+    "start": 445.9,
+    "end": 473.8
+   }
+  ]
  },
  {
   "id": "L07-1",
   "split": "dev",
   "question": "What's the difference between black box and glass box testing?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-07",
+    "start": 494.9,
+    "end": 526.9
+   },
+   {
+    "episode": "mit60001f16-07",
+    "start": 528.3,
+    "end": 564.9
+   },
+   {
+    "episode": "mit60001f16-07",
+    "start": 599.7,
+    "end": 641.7
+   }
+  ]
  },
  {
   "id": "L07-2",
   "split": "dev",
   "question": "How do I handle bad user input without crashing the program?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-07",
+    "start": 1333.17,
+    "end": 1408.73
+   },
+   {
+    "episode": "mit60001f16-07",
+    "start": 1438.9,
+    "end": 1479.3
+   },
+   {
+    "episode": "mit60001f16-07",
+    "start": 1522.7,
+    "end": 1562.8
+   }
+  ]
  },
  {
   "id": "L07-3",
   "split": "dev",
   "question": "When would I use an assert statement?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-07",
+    "start": 2250.4,
+    "end": 2300.5
+   },
+   {
+    "episode": "mit60001f16-07",
+    "start": 2371.0,
+    "end": 2416.1
+   },
+   {
+    "episode": "mit60001f16-07",
+    "start": 2446.5,
+    "end": 2483.4
+   }
+  ]
  },
  {
   "id": "L07-4",
   "split": "dev",
   "question": "What is a good way to track down a bug using print statements?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-07",
+    "start": 918.9,
+    "end": 946.6
+   },
+   {
+    "episode": "mit60001f16-07",
+    "start": 965.7,
+    "end": 1006.2
+   }
+  ]
  },
  {
   "id": "L08-1",
   "split": "test",
   "question": "What is the self parameter?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-08",
+    "start": 922.3,
+    "end": 958.8
+   },
+   {
+    "episode": "mit60001f16-08",
+    "start": 955.4,
+    "end": 997.4
+   },
+   {
+    "episode": "mit60001f16-08",
+    "start": 1144.7,
+    "end": 1180.0
+   },
+   {
+    "episode": "mit60001f16-08",
+    "start": 1313.2,
+    "end": 1348.5
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 569.5,
+    "end": 596.4
+   }
+  ]
  },
  {
   "id": "L08-2",
   "split": "test",
   "question": "What does the __init__ method do?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-08",
+    "start": 887.8,
+    "end": 927.8
+   },
+   {
+    "episode": "mit60001f16-08",
+    "start": 1118.9,
+    "end": 1155.3
+   }
+  ]
  },
  {
   "id": "L08-3",
   "split": "test",
   "question": "How do I control what gets printed when I print my own object?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-08",
+    "start": 1687.8,
+    "end": 1723.3
+   },
+   {
+    "episode": "mit60001f16-08",
+    "start": 1733.97,
+    "end": 1799.33
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 704.29,
+    "end": 767.7
+   }
+  ]
  },
  {
   "id": "L08-4",
   "split": "test",
   "question": "How can I make the plus sign work on my own class?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-08",
+    "start": 1964.3,
+    "end": 1997.7
+   }
+  ]
  },
  {
   "id": "L09-1",
   "split": "dev",
   "question": "Why should I use getter and setter methods instead of touching attributes directly?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-09",
+    "start": 765.3,
+    "end": 800.2
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 833.9,
+    "end": 872.4
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 886.74,
+    "end": 962.41
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 957.3,
+    "end": 1000.9
+   }
+  ]
  },
  {
   "id": "L09-2",
   "split": "dev",
   "question": "How does a subclass reuse or replace behaviour from its parent class?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-09",
+    "start": 1411.3,
+    "end": 1443.8
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 1613.4,
+    "end": 1651.8
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 1649.7,
+    "end": 1678.0
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 1699.83,
+    "end": 1757.9
+   }
+  ]
  },
  {
   "id": "L09-3",
   "split": "dev",
   "question": "What is a variable shared by all instances of a class good for?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-09",
+    "start": 2182.5,
+    "end": 2218.2
+   },
+   {
+    "episode": "mit60001f16-09",
+    "start": 2465.1,
+    "end": 2508.4
+   }
+  ]
  },
  {
   "id": "L10-1",
   "split": "test",
   "question": "Why not just time a program with a clock to judge how efficient it is?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-10",
+    "start": 679.68,
+    "end": 734.05
+   },
+   {
+    "episode": "mit60001f16-10",
+    "start": 728.39,
+    "end": 789.05
+   }
+  ]
  },
  {
   "id": "L10-2",
   "split": "test",
   "question": "What does big O notation describe?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-10",
+    "start": 586.6,
+    "end": 640.47
+   },
+   {
+    "episode": "mit60001f16-10",
+    "start": 1547.2,
+    "end": 1578.8
+   },
+   {
+    "episode": "mit60001f16-10",
+    "start": 1600.6,
+    "end": 1628.5
+   },
+   {
+    "episode": "mit60001f16-11",
+    "start": 60.4,
+    "end": 89.7
+   }
+  ]
  },
  {
   "id": "L10-3",
   "split": "test",
   "question": "Which terms can I drop when working out the order of growth?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-10",
+    "start": 1791.0,
+    "end": 1846.22
+   },
+   {
+    "episode": "mit60001f16-10",
+    "start": 1842.3,
+    "end": 1868.0
+   },
+   {
+    "episode": "mit60001f16-10",
+    "start": 1891.36,
+    "end": 1948.35
+   }
+  ]
  },
  {
   "id": "L11-1",
   "split": "dev",
   "question": "Why is bisection search on a sorted list logarithmic?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-11",
+    "start": 663.75,
+    "end": 717.16
+   },
+   {
+    "episode": "mit60001f16-11",
+    "start": 731.0,
+    "end": 757.3
+   },
+   {
+    "episode": "mit60001f16-11",
+    "start": 900.3,
+    "end": 925.3
+   }
+  ]
  },
  {
   "id": "L11-2",
   "split": "dev",
   "question": "Why is the naive recursive Fibonacci exponential?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-11",
+    "start": 2613.8,
+    "end": 2642.6
+   },
+   {
+    "episode": "mit60001f16-11",
+    "start": 2711.7,
+    "end": 2746.1
+   },
+   {
+    "episode": "mit60001f16-11",
+    "start": 2785.6,
+    "end": 2815.8
+   }
+  ]
  },
  {
   "id": "L11-3",
   "split": "dev",
   "question": "How many subsets does a set have, and what does that mean for running time?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-11",
+    "start": 2376.28,
+    "end": 2433.03
+   },
+   {
+    "episode": "mit60001f16-11",
+    "start": 2487.55,
+    "end": 2549.5
+   }
+  ]
  },
  {
   "id": "L12-1",
   "split": "test",
   "question": "Is it worth sorting a list before searching it?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-12",
+    "start": 479.6,
+    "end": 519.6
+   },
+   {
+    "episode": "mit60001f16-12",
+    "start": 509.7,
+    "end": 534.6
+   },
+   {
+    "episode": "mit60001f16-12",
+    "start": 591.0,
+    "end": 617.8
+   },
+   {
+    "episode": "mit60001f16-12",
+    "start": 2559.6,
+    "end": 2585.6
+   }
+  ]
  },
  {
   "id": "L12-2",
   "split": "test",
   "question": "How does merge sort combine two sorted halves?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-12",
+    "start": 1624.4,
+    "end": 1650.8
+   },
+   {
+    "episode": "mit60001f16-12",
+    "start": 1992.79,
+    "end": 2047.02
+   },
+   {
+    "episode": "mit60001f16-12",
+    "start": 2083.96,
+    "end": 2132.58
+   },
+   {
+    "episode": "mit60001f16-12",
+    "start": 2129.4,
+    "end": 2182.36
+   }
+  ]
  },
  {
   "id": "L12-3",
   "split": "test",
   "question": "What is the worst way to sort a deck of cards?",
-  "gold": []
+  "gold": [
+   {
+    "episode": "mit60001f16-12",
+    "start": 664.9,
+    "end": 690.2
+   },
+   {
+    "episode": "mit60001f16-12",
+    "start": 741.7,
+    "end": 772.9
+   }
+  ]
  },
  {
   "id": "none-dev-1",
