@@ -20,7 +20,7 @@ SAMPLES = [
     "Why does changing one list sometimes change another one?",
     "How does bisection search find a square root so quickly?",
     "What is a base case in recursion?",
-    "Why use a dictionary instead of two lists?",
+    "What does the break statement do?",
     "What does self mean in a Python class?",
     "How do I train a neural network in PyTorch?",
 ]

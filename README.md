@@ -1,51 +1,86 @@
 # Spoken RAG
 
-Ask questions across hours of lectures and podcasts. Every claim in an answer is cited to **who said
-it**, **when**, and **which slide was on screen**, and plays as a clip. Quality is measured on
-human-verified data, not judged by eye.
+Ask a question about a 12-lecture MIT programming course and get an answer cited to the second it was said. Each
+citation plays the lecture video from that moment, next to the slide that was on screen.
 
-> **Status: work in progress.** Ingestion of speech and lecture slides works end to end; retrieval and
-> answering are next. See [docs/PLAN.md](docs/PLAN.md) for the roadmap and [docs/RESULTS.md](docs/RESULTS.md)
-> for every measured number, with the command that produced it.
+It runs on one laptop with open models: no API key, no database and no paid service.
 
-## What works today
+## How it works
 
-**Speech:** media -> 16 kHz audio (ffmpeg) -> faster-whisper large-v3-turbo with word timestamps and
-Silero VAD -> pyannote community-1 speaker turns -> word-level speaker attribution -> sentence-aware,
-speaker-turn chunks that keep their timestamps.
+```
+lecture video ─┬─> speech to text, with a time for every word (faster-whisper) ─┐
+               └─> find the slides (OpenCV) and read them (PP-OCR on ONNX) ─────┴─> 553 timestamped passages
+                                                                                             │
+question ─> keyword search (BM25) + meaning search (embeddings), merged by rank <────────────┘
+                │
+                └─> top 5 passages ─> small local LLM writes 1-3 sentences
+                                              │
+                        code finds the lecture moment closest to each sentence
+                        close enough: cite it      not close enough: remove it
+```
 
-**Lecture video (computer vision):** OpenCV samples frames at 1 fps -> blurred grayscale signatures ->
-cut detection by mean absolute difference -> stable shots -> slide vs camera-shot classification ->
-merge a slide shown again after a cut-away -> keyframes OCR'd with PP-OCR models on ONNX Runtime ->
-each transcript chunk carries the text of the slides on screen while it was spoken.
+- **Search** is about 100 lines of plain Python ([index.py](src/spokenrag/index.py)): BM25, embeddings and
+  reciprocal rank fusion, without a RAG framework.
+- **The LLM never chooses its own citations** ([answer.py](src/spokenrag/answer.py)). Asked to cite, the small model
+  often pointed at the wrong sentence or at none. Now it only writes, and code attaches the evidence.
+- **It can say "not found"** when a question is off topic or nothing supports the answer.
+- **The demo page needs no server.** The same search runs in the browser ([search.js](docs/demo/search.js)), and a
+  test checks that both versions rank passages the same way.
 
-| Measured so far (details in RESULTS.md) | |
+## Results
+
+Measured on 54 questions: 44 the lectures answer and 10 they don't. Settings were chosen on the odd-numbered lectures
+(dev); these are the even-numbered ones (test). Details and failures: [docs/RESULTS.md](docs/RESULTS.md).
+
+| Test questions | Result |
 |---|---|
-| ASR speed, RTX 4050 laptop (6 GB) | 52-67x real time |
-| Slide detection, MIT 6.0001 L1 vs the official deck | 30/34 slides recovered, 0 false detections in 44 keyframes |
-| Frame sampling + slide classification | 326x real time on CPU |
+| A correct passage is in the top 5 | 21 / 22 |
+| A correct passage is ranked first | 15 / 22 |
+| Question gets an answer | 21 / 22 |
+| Answer cites a moment marked correct in the answer key | 14 / 22 |
+| Off-topic question is refused | 4 / 5 |
+| Time per question (RTX 4050 laptop, 6 GB) | 4.1 s median |
 
-## Roadmap
-Hybrid search (BM25 + dense) over transcript and slide text, with Contextual Retrieval and a reranker;
-cited answers with clips; speaker-scoped and cross-episode questions; abstention; a fine-tuned embedder
-and reranker; a published eval (retrieval, faithfulness, timestamp hit rate, slide detection and OCR
-accuracy, latency, cost); a web UI. Full list in [docs/PLAN.md](docs/PLAN.md).
+**Read these with care.** The test set is small, and its questions and answer key were written with an AI assistant
+and have not been checked by a second person yet. The citation check measures similarity, not truth, so a wrong
+sentence that sounds like the lecture can still get through.
 
-## Quick start
+## Try it
+
+You need [uv](https://docs.astral.sh/uv/) and Python 3.12 (uv installs it). The demo page is already built:
+
+```bash
+git clone https://github.com/RishiKar448/spoken-rag.git
+cd spoken-rag
+python -m http.server 8000 --directory docs/demo     # then open http://localhost:8000
+```
+
+The sample questions show answers written in advance; any other question shows the matching moments. For written
+answers to your own questions, build the index. An NVIDIA GPU with 6 GB is enough.
 
 ```bash
 uv sync
-cp .env.example .env        # HF_TOKEN for diarization; ANTHROPIC_API_KEY later
-uv run pytest
-uv run spokenrag ingest mit60001f16-01 --no-diarize   # download, transcribe, chunk
-uv run spokenrag slides mit60001f16-01                # detect + OCR slides, attach to chunks
+uv run spokenrag ingest --all --no-diarize    # download and transcribe the 12 lectures (about 1.2 GB)
+uv run spokenrag slides --all                 # find and read the slides, about 2 min per lecture
+uv run spokenrag index
+uv run spokenrag ask "Why can't I change a letter in a string?"
 ```
 
-`uv run spokenrag corpus-archive <archive.org item> --match <pattern>` adds more CC-licensed lectures.
+| Command | What it does |
+|---|---|
+| `uv run spokenrag search "..."` | Show the best passages without the LLM |
+| `uv run spokenrag eval --answers` | Re-run the evaluation and write `results/eval.json` |
+| `uv run spokenrag demo` | Rebuild the demo page's data |
+| `uv run pytest` | Run the tests (no GPU or network needed) |
+
+## Not done yet
+- Telling speakers apart: the code is there, but it hasn't been run or measured, and these lectures have one main speaker each.
+- Checking whether the lecture really supports a sentence, rather than only resembling it.
+- A larger test set checked by people.
 
 ## Data and license
-
-The corpus is MIT OpenCourseWare lectures, obtained through the Internet Archive and licensed
-[CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/). Attribution for each episode is in
-`data/corpus.json`. Media and derived data are not in this repo. Derived data and any models fine-tuned
-on it are shared under the same license, for non-commercial use only. The code is MIT licensed.
+The lectures are MIT OpenCourseWare 6.0001, *Introduction to Computer Science and Programming in Python*, Fall 2016
+(Ana Bell, Eric Grimson, John Guttag), from the Internet Archive under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The transcripts, slide images and other derived
+data in `docs/demo` and `results` are shared under the same license, for non-commercial use. The code is MIT licensed.
+This project is not affiliated with MIT.

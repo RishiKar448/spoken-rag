@@ -1,7 +1,7 @@
 [project]
 name = "spokenrag"
 version = "0.1.0"
-description = "Question answering over lectures and podcasts with speaker-attributed, timestamp-cited answers and a published eval."
+description = "Ask questions across lecture videos and get answers cited to the second they were said, with a published evaluation."
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "torch==2.8.0",
@@ -12,11 +12,7 @@ dependencies = [
     "numpy>=1.26",
     "imageio-ffmpeg>=0.5",
     "sentence-transformers>=5.1",
-    "anthropic>=0.100",
-    "fastapi>=0.115",
-    "uvicorn[standard]>=0.30",
-    "psycopg[binary]>=3.2",
-    "pgvector>=0.3",
+    "transformers>=4.51",
     "pydantic>=2.7",
     "python-dotenv>=1.0",
     "httpx>=0.27",

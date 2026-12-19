@@ -12,3 +12,11 @@ data/transcripts/
 data/chunks/
 models/
 data/slides/
+data/index/
+
+# Working notes, kept local
+CLAUDE.md
+docs/PROGRESS.md
+docs/PLAN.md
+docs/DECISIONS.md
+docs/research_report_*.md

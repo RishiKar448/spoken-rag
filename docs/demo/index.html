@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
 <title>Spoken RAG: ask an MIT course</title>
 <style>
 :root { --bg:#f4f5f1; --panel:#fff; --ink:#1d2a26; --muted:#5b6a64; --line:#d5dbd5; --accent:#0b6b50; --mark:#ffe9a8; }
@@ -76,7 +77,7 @@ function play(ep, t) {
   const go = () => { v.currentTime = Math.max(0, t - 1); v.play().catch(() => {}); };
   if (v.dataset.ep !== ep) { v.dataset.ep = ep; v.src = e.video; v.addEventListener("loadedmetadata", go, { once: true }); v.load(); } else go();
   showSlide(ep, t);
-  $("now").textContent = `${e.title}, from ${clock(t)}`;
+  $("now").textContent = `${lecture(ep)}, from ${clock(t)}`;
 }
 function showSlide(ep, t) {
   const s = data.episodes[ep].slides.find(s => s.shown.some(([a, b]) => t >= a && t <= b));

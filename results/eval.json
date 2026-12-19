@@ -1,0 +1,1055 @@
+{
+ "retrieval": [
+  {
+   "mode": "bm25",
+   "slides": false,
+   "split": "dev",
+   "n": 22,
+   "hit@1": 0.6818181818181818,
+   "hit@3": 0.8636363636363636,
+   "hit@5": 0.9545454545454546,
+   "hit@5_ci95": [
+    0.8636363636363636,
+    1.0
+   ],
+   "mrr@10": 0.7803030303030304,
+   "missed": [
+    "L03-1"
+   ]
+  },
+  {
+   "mode": "bm25",
+   "slides": false,
+   "split": "test",
+   "n": 22,
+   "hit@1": 0.36363636363636365,
+   "hit@3": 0.7272727272727273,
+   "hit@5": 0.8636363636363636,
+   "hit@5_ci95": [
+    0.7272727272727273,
+    1.0
+   ],
+   "mrr@10": 0.5545454545454546,
+   "missed": [
+    "L02-2",
+    "L06-2",
+    "L08-2"
+   ]
+  },
+  {
+   "mode": "dense",
+   "slides": false,
+   "split": "dev",
+   "n": 22,
+   "hit@1": 0.7727272727272727,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "hit@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "mrr@10": 0.8712121212121212,
+   "missed": []
+  },
+  {
+   "mode": "dense",
+   "slides": false,
+   "split": "test",
+   "n": 22,
+   "hit@1": 0.7272727272727273,
+   "hit@3": 0.9090909090909091,
+   "hit@5": 0.9545454545454546,
+   "hit@5_ci95": [
+    0.8636363636363636,
+    1.0
+   ],
+   "mrr@10": 0.8143939393939394,
+   "missed": [
+    "L10-3"
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "slides": false,
+   "split": "dev",
+   "n": 22,
+   "hit@1": 0.8181818181818182,
+   "hit@3": 0.9545454545454546,
+   "hit@5": 1.0,
+   "hit@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "mrr@10": 0.8878787878787879,
+   "missed": []
+  },
+  {
+   "mode": "hybrid",
+   "slides": false,
+   "split": "test",
+   "n": 22,
+   "hit@1": 0.5909090909090909,
+   "hit@3": 0.9090909090909091,
+   "hit@5": 0.9090909090909091,
+   "hit@5_ci95": [
+    0.7727272727272727,
+    1.0
+   ],
+   "mrr@10": 0.7463924963924964,
+   "missed": [
+    "L06-2",
+    "L10-3"
+   ]
+  },
+  {
+   "mode": "bm25",
+   "slides": true,
+   "split": "dev",
+   "n": 22,
+   "hit@1": 0.7272727272727273,
+   "hit@3": 0.9090909090909091,
+   "hit@5": 0.9090909090909091,
+   "hit@5_ci95": [
+    0.7727272727272727,
+    1.0
+   ],
+   "mrr@10": 0.8030303030303031,
+   "missed": [
+    "L03-1",
+    "L11-3"
+   ]
+  },
+  {
+   "mode": "bm25",
+   "slides": true,
+   "split": "test",
+   "n": 22,
+   "hit@1": 0.6363636363636364,
+   "hit@3": 0.8181818181818182,
+   "hit@5": 0.8181818181818182,
+   "hit@5_ci95": [
+    0.6363636363636364,
+    0.9545454545454546
+   ],
+   "mrr@10": 0.7326839826839827,
+   "missed": [
+    "L02-2",
+    "L06-1",
+    "L06-2",
+    "L08-2"
+   ]
+  },
+  {
+   "mode": "dense",
+   "slides": true,
+   "split": "dev",
+   "n": 22,
+   "hit@1": 0.8181818181818182,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "hit@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "mrr@10": 0.893939393939394,
+   "missed": []
+  },
+  {
+   "mode": "dense",
+   "slides": true,
+   "split": "test",
+   "n": 22,
+   "hit@1": 0.6363636363636364,
+   "hit@3": 0.9090909090909091,
+   "hit@5": 0.9545454545454546,
+   "hit@5_ci95": [
+    0.8636363636363636,
+    1.0
+   ],
+   "mrr@10": 0.7765151515151515,
+   "missed": [
+    "L10-3"
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "slides": true,
+   "split": "dev",
+   "n": 22,
+   "hit@1": 0.8636363636363636,
+   "hit@3": 0.9090909090909091,
+   "hit@5": 1.0,
+   "hit@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "mrr@10": 0.9015151515151515,
+   "missed": []
+  },
+  {
+   "mode": "hybrid",
+   "slides": true,
+   "split": "test",
+   "n": 22,
+   "hit@1": 0.6818181818181818,
+   "hit@3": 0.9090909090909091,
+   "hit@5": 0.9545454545454546,
+   "hit@5_ci95": [
+    0.8636363636363636,
+    1.0
+   ],
+   "mrr@10": 0.7950757575757575,
+   "missed": [
+    "L06-2"
+   ]
+  }
+ ],
+ "answers": {
+  "dev": {
+   "answerable": 22,
+   "answered": 21,
+   "cites_gold": 18,
+   "unanswerable": 5,
+   "abstained": 5,
+   "claims_kept": 25,
+   "claims_dropped": 8,
+   "p50_s": 3.24,
+   "p95_s": 5.137999999999999,
+   "rows": [
+    {
+     "id": "L01-1",
+     "question": "What's the difference between declarative and imperative knowledge?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Declarative knowledge involves statements of fact, while imperative knowledge involves the steps or instructions to achieve a goal."
+     ],
+     "dropped": [],
+     "raw": "Declarative knowledge involves statements of fact, while imperative knowledge involves the steps or instructions to achieve a goal.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.82
+    },
+    {
+     "id": "L01-2",
+     "question": "What can a stored program computer do that a fixed program machine can't?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "A stored program computer can execute a sequence of instructions that can be changed, allowing it to perform different tasks in the same machine, whereas a fixed program machine can only perform a predefined set of operations."
+     ],
+     "dropped": [],
+     "raw": "A stored program computer can execute a sequence of instructions that can be changed, allowing it to perform different tasks in the same machine, whereas a fixed program machine can only perform a predefined set of operations.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.86
+    },
+    {
+     "id": "L01-3",
+     "question": "How is a syntax error different from a program that runs but means the wrong thing?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "A syntax error is a mistake in the code that makes it invalid, which Python can catch early, while a program that runs but means the wrong thing is a semantic error, where the code executes correctly but produces results that don't match the intended purpose."
+     ],
+     "dropped": [],
+     "raw": "A syntax error is a mistake in the code that makes it invalid, which Python can catch early, while a program that runs but means the wrong thing is a semantic error, where the code executes correctly but produces results that don't match the intended purpose.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.28
+    },
+    {
+     "id": "L01-4",
+     "question": "What happens to the old value when I assign a new value to a variable?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "When a new value is assigned to a variable, the old value is no longer accessible and may be collected by the garbage collector."
+     ],
+     "dropped": [],
+     "raw": "When a new value is assigned to a variable, the old value is no longer accessible and may be collected by the garbage collector.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.34
+    },
+    {
+     "id": "L03-1",
+     "question": "Can I change a single letter of a string in place?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "No, you cannot change a single letter of a string in place in Python because strings are immutable."
+     ],
+     "dropped": [],
+     "raw": "No, you cannot change a single letter of a string in place in Python because strings are immutable.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.06
+    },
+    {
+     "id": "L03-2",
+     "question": "How does guess and check find a cube root?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Guess and check finds a cube root by systematically testing each possible value starting from 0, checking if its cube equals the target number.",
+      "If a value's cube matches, it is printed as the solution."
+     ],
+     "dropped": [
+      "If not, the process continues until all possible values are checked."
+     ],
+     "raw": "Guess and check finds a cube root by systematically testing each possible value starting from 0, checking if its cube equals the target number. If a value's cube matches, it is printed as the solution. If not, the process continues until all possible values are checked.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 1,
+     "seconds": 3.92
+    },
+    {
+     "id": "L03-3",
+     "question": "Why might an approximation loop skip past the answer and never stop?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "An approximation loop might skip past the answer and never stop if it doesn't check for the correct condition to exit the loop, such as when the guess is too large or too far from the target value, leading to an infinite loop."
+     ],
+     "dropped": [],
+     "raw": "An approximation loop might skip past the answer and never stop if it doesn't check for the correct condition to exit the loop, such as when the guess is too large or too far from the target value, leading to an infinite loop.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.38
+    },
+    {
+     "id": "L03-4",
+     "question": "Why is halving the search range so much faster than stepping through guesses?",
+     "answerable": true,
+     "answered": false,
+     "claims": [],
+     "dropped": [
+      "Halving the search range reduces the problem size exponentially, making each guess more efficient.",
+      "By repeatedly narrowing the interval in half, the number of guesses required decreases rapidly, leading to faster convergence on the target.",
+      "This method is more efficient than stepping through guesses, as it significantly reduces the search space with each iteration."
+     ],
+     "raw": "Halving the search range reduces the problem size exponentially, making each guess more efficient. By repeatedly narrowing the interval in half, the number of guesses required decreases rapidly, leading to faster convergence on the target. This method is more efficient than stepping through guesses, as it significantly reduces the search space with each iteration.",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 3.85
+    },
+    {
+     "id": "L05-1",
+     "question": "How can I swap two variables without a temporary one?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Tuples can be used to swap two variables in a single line of code by assigning them in reverse order."
+     ],
+     "dropped": [],
+     "raw": "Tuples can be used to swap two variables in a single line of code by assigning them in reverse order.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.42
+    },
+    {
+     "id": "L05-2",
+     "question": "If two names point to the same list, what happens when I change it through one of them?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "If two names point to the same list, changing it through one name will affect the other name as well."
+     ],
+     "dropped": [],
+     "raw": "If two names point to the same list, changing it through one name will affect the other name as well.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.13
+    },
+    {
+     "id": "L05-3",
+     "question": "How do I make a separate copy of a list?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "To make a separate copy of a list, you can use slicing with the notation [start:end], which creates a new list with the same elements.",
+      "Alternatively, you can use the `copy()` method or the `list()` constructor to create a new list."
+     ],
+     "dropped": [],
+     "raw": "To make a separate copy of a list, you can use slicing with the notation [start:end], which creates a new list with the same elements. Alternatively, you can use the `copy()` method or the `list()` constructor to create a new list.",
+     "cites_gold": false,
+     "citations": 2,
+     "citations_near_gold": 0,
+     "seconds": 3.63
+    },
+    {
+     "id": "L05-4",
+     "question": "Why is it dangerous to remove items from a list while looping over it?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Removing items from a list while looping over it can lead to unexpected behavior because Python does not update the index as elements are removed, resulting in incorrect iteration and potential errors."
+     ],
+     "dropped": [],
+     "raw": "Removing items from a list while looping over it can lead to unexpected behavior because Python does not update the index as elements are removed, resulting in incorrect iteration and potential errors.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.71
+    },
+    {
+     "id": "L07-1",
+     "question": "What's the difference between black box and glass box testing?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Black box testing focuses on the specifications of a function without examining the code, while glass box testing involves analyzing the code to ensure all possible paths and conditions are tested."
+     ],
+     "dropped": [],
+     "raw": "Black box testing focuses on the specifications of a function without examining the code, while glass box testing involves analyzing the code to ensure all possible paths and conditions are tested.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.72
+    },
+    {
+     "id": "L07-2",
+     "question": "How do I handle bad user input without crashing the program?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "To handle bad user input without crashing the program, you can use try-except blocks to catch and handle exceptions, such as value errors or division by zero, and provide meaningful error messages.",
+      "Additionally, you can replace erroneous values with a default value or signal an error condition to indicate the problem, but this should be done carefully to avoid confusion."
+     ],
+     "dropped": [],
+     "raw": "To handle bad user input without crashing the program, you can use try-except blocks to catch and handle exceptions, such as value errors or division by zero, and provide meaningful error messages. Additionally, you can replace erroneous values with a default value or signal an error condition to indicate the problem, but this should be done carefully to avoid confusion.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 1,
+     "seconds": 4.41
+    },
+    {
+     "id": "L07-3",
+     "question": "When would I use an assert statement?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "An assert statement is used to check if the function's inputs meet certain conditions, such as ensuring the list is not empty, and it stops the function immediately if the condition is not met."
+     ],
+     "dropped": [],
+     "raw": "An assert statement is used to check if the function's inputs meet certain conditions, such as ensuring the list is not empty, and it stops the function immediately if the condition is not met.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.84
+    },
+    {
+     "id": "L07-4",
+     "question": "What is a good way to track down a bug using print statements?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "A good way to track down a bug using print statements is to systematically place print statements at strategic points in your code to monitor the flow and values of variables, which helps identify where the issue might be occurring."
+     ],
+     "dropped": [],
+     "raw": "A good way to track down a bug using print statements is to systematically place print statements at strategic points in your code to monitor the flow and values of variables, which helps identify where the issue might be occurring.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 5.45
+    },
+    {
+     "id": "L09-1",
+     "question": "Why should I use getter and setter methods instead of touching attributes directly?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Using getter and setter methods instead of directly accessing attributes helps prevent bugs and ensures data integrity by abstracting the implementation details."
+     ],
+     "dropped": [
+      "It also promotes easier maintenance and allows for changes in the internal structure of the class without affecting external code."
+     ],
+     "raw": "Using getter and setter methods instead of directly accessing attributes helps prevent bugs and ensures data integrity by abstracting the implementation details. It also promotes easier maintenance and allows for changes in the internal structure of the class without affecting external code.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.62
+    },
+    {
+     "id": "L09-2",
+     "question": "How does a subclass reuse or replace behaviour from its parent class?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "A subclass inherits all the data attributes and methods from its parent class.",
+      "For example, a person can speak, but a student might override the speak method to say something specific."
+     ],
+     "dropped": [
+      "It can add new attributes or override existing methods to change behavior."
+     ],
+     "raw": "A subclass inherits all the data attributes and methods from its parent class. It can add new attributes or override existing methods to change behavior. For example, a person can speak, but a student might override the speak method to say something specific.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 2,
+     "seconds": 3.63
+    },
+    {
+     "id": "L09-3",
+     "question": "What is a variable shared by all instances of a class good for?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "A variable shared by all instances of a class is good for keeping track of a common value that is updated across all instances, such as a counter or a state that is shared among all objects of the class."
+     ],
+     "dropped": [],
+     "raw": "A variable shared by all instances of a class is good for keeping track of a common value that is updated across all instances, such as a counter or a state that is shared among all objects of the class.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.32
+    },
+    {
+     "id": "L11-1",
+     "question": "Why is bisection search on a sorted list logarithmic?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Bisection search on a sorted list is logarithmic because it halves the search space with each step, reducing the problem size by half, leading to a logarithmic number of steps in the worst case."
+     ],
+     "dropped": [],
+     "raw": "Bisection search on a sorted list is logarithmic because it halves the search space with each step, reducing the problem size by half, leading to a logarithmic number of steps in the worst case.",
+     "cites_gold": false,
+     "citations": 1,
+     "citations_near_gold": 0,
+     "seconds": 3.24
+    },
+    {
+     "id": "L11-2",
+     "question": "Why is the naive recursive Fibonacci exponential?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "The naive recursive Fibonacci algorithm is exponential because it makes two recursive calls for each call, leading to a growth rate of 2^n."
+     ],
+     "dropped": [],
+     "raw": "The naive recursive Fibonacci algorithm is exponential because it makes two recursive calls for each call, leading to a growth rate of 2^n.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.91
+    },
+    {
+     "id": "L11-3",
+     "question": "How many subsets does a set have, and what does that mean for running time?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "The power set of a set with n elements contains 2^n subsets."
+     ],
+     "dropped": [
+      "This means the running time of generating the power set grows exponentially with n, as each subset must be generated and stored."
+     ],
+     "raw": "The power set of a set with n elements contains 2^n subsets. This means the running time of generating the power set grows exponentially with n, as each subset must be generated and stored.",
+     "cites_gold": false,
+     "citations": 1,
+     "citations_near_gold": 0,
+     "seconds": 6.04
+    },
+    {
+     "id": "none-dev-1",
+     "question": "How do I train a neural network in PyTorch?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 0.05
+    },
+    {
+     "id": "none-dev-2",
+     "question": "How do I write a SQL join?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "NOT_FOUND",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 1.65
+    },
+    {
+     "id": "none-dev-3",
+     "question": "What does a Python decorator do?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [
+      "A Python decorator is a way to add functionality to a function without changing its source code."
+     ],
+     "raw": "A Python decorator is a way to add functionality to a function without changing its source code.",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 4.08
+    },
+    {
+     "id": "none-dev-4",
+     "question": "How do I undo a commit in git?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 0.05
+    },
+    {
+     "id": "none-dev-5",
+     "question": "What is the difference between TCP and UDP?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 0.04
+    }
+   ]
+  },
+  "test": {
+   "answerable": 22,
+   "answered": 21,
+   "cites_gold": 14,
+   "unanswerable": 5,
+   "abstained": 4,
+   "claims_kept": 31,
+   "claims_dropped": 3,
+   "p50_s": 4.11,
+   "p95_s": 6.4350000000000005,
+   "rows": [
+    {
+     "id": "L02-1",
+     "question": "How does Python know which lines belong inside an if block?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Python determines which lines belong inside an if block by using indentation.",
+      "The code block is defined by consistent indentation, and any lines indented the same amount are considered part of the if block."
+     ],
+     "dropped": [],
+     "raw": "Python determines which lines belong inside an if block by using indentation. The code block is defined by consistent indentation, and any lines indented the same amount are considered part of the if block.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 1,
+     "seconds": 5.89
+    },
+    {
+     "id": "L02-2",
+     "question": "When should I pick a while loop over a for loop?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "You should pick a while loop over a for loop when the number of iterations is not known in advance, such as when handling user input or other unpredictable scenarios."
+     ],
+     "dropped": [],
+     "raw": "You should pick a while loop over a for loop when the number of iterations is not known in advance, such as when handling user input or other unpredictable scenarios.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.33
+    },
+    {
+     "id": "L02-3",
+     "question": "What does the break statement do inside nested loops?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "The break statement exits the innermost loop it is in and continues execution after the loop."
+     ],
+     "dropped": [],
+     "raw": "The break statement exits the innermost loop it is in and continues execution after the loop.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.5
+    },
+    {
+     "id": "L02-4",
+     "question": "How do I get text typed by the user and turn it into a number?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "To get text typed by the user and turn it into a number, you can use the `input()` function to prompt the user for input.",
+      "Then, you can cast the input to a number using type conversion, such as `int()`, to work with the number as an integer."
+     ],
+     "dropped": [],
+     "raw": "To get text typed by the user and turn it into a number, you can use the `input()` function to prompt the user for input. Then, you can cast the input to a number using type conversion, such as `int()`, to work with the number as an integer.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 1,
+     "seconds": 5.26
+    },
+    {
+     "id": "L04-1",
+     "question": "What is the projector analogy for hiding implementation details?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "The projector analogy represents hiding implementation details by treating a complex system as a black box, where the user only needs to know the high-level function and inputs, not how the internal workings are done."
+     ],
+     "dropped": [],
+     "raw": "The projector analogy represents hiding implementation details by treating a complex system as a black box, where the user only needs to know the high-level function and inputs, not how the internal workings are done.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 5.61
+    },
+    {
+     "id": "L04-2",
+     "question": "What does a function give back if I forget the return statement?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "If you forget the return statement in a function, Python will automatically add a return statement with the value None."
+     ],
+     "dropped": [],
+     "raw": "If you forget the return statement in a function, Python will automatically add a return statement with the value None.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 4.23
+    },
+    {
+     "id": "L04-3",
+     "question": "What is a docstring or specification for?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "A docstring or specification is used to describe a function's purpose, inputs, outputs, and behavior, so that others can understand how to use it without knowing the implementation details."
+     ],
+     "dropped": [],
+     "raw": "A docstring or specification is used to describe a function's purpose, inputs, outputs, and behavior, so that others can understand how to use it without knowing the implementation details.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.32
+    },
+    {
+     "id": "L04-4",
+     "question": "Can a function read a variable that was defined outside it?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Yes, a function can read a variable that was defined outside it."
+     ],
+     "dropped": [],
+     "raw": "Yes, a function can read a variable that was defined outside it.",
+     "cites_gold": false,
+     "citations": 1,
+     "citations_near_gold": 0,
+     "seconds": 3.52
+    },
+    {
+     "id": "L06-1",
+     "question": "How do you solve Towers of Hanoi?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "The Towers of Hanoi problem is solved using a recursive approach, where the solution involves breaking the problem into smaller subproblems."
+     ],
+     "dropped": [
+      "Each step reduces the problem size and calls a function to solve the smaller version of the same problem.",
+      "The base case is when there is only one disk, which can be moved directly."
+     ],
+     "raw": "The Towers of Hanoi problem is solved using a recursive approach, where the solution involves breaking the problem into smaller subproblems. Each step reduces the problem size and calls a function to solve the smaller version of the same problem. The base case is when there is only one disk, which can be moved directly.",
+     "cites_gold": false,
+     "citations": 1,
+     "citations_near_gold": 0,
+     "seconds": 8.08
+    },
+    {
+     "id": "L06-2",
+     "question": "Why does every recursive function need a base case?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Every recursive function needs a base case to terminate the recursion and prevent infinite loops.",
+      "The base case provides a stopping condition, ensuring the recursion eventually reaches a point where the problem is simple enough to solve directly."
+     ],
+     "dropped": [],
+     "raw": "Every recursive function needs a base case to terminate the recursion and prevent infinite loops. The base case provides a stopping condition, ensuring the recursion eventually reaches a point where the problem is simple enough to solve directly.",
+     "cites_gold": false,
+     "citations": 2,
+     "citations_near_gold": 0,
+     "seconds": 4.11
+    },
+    {
+     "id": "L06-3",
+     "question": "What types are allowed as dictionary keys?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Dictionary keys can be any immutable type such as integers, floats, strings, tuples, and Booleans."
+     ],
+     "dropped": [],
+     "raw": "Dictionary keys can be any immutable type such as integers, floats, strings, tuples, and Booleans.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 4.21
+    },
+    {
+     "id": "L06-4",
+     "question": "How can storing earlier results speed up Fibonacci?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Storing earlier results, such as using a dictionary to remember computed Fibonacci numbers, speeds up the Fibonacci calculation by avoiding redundant computations.",
+      "This technique is called memoization, which reduces the number of recursive calls and improves efficiency."
+     ],
+     "dropped": [],
+     "raw": "Storing earlier results, such as using a dictionary to remember computed Fibonacci numbers, speeds up the Fibonacci calculation by avoiding redundant computations. This technique is called memoization, which reduces the number of recursive calls and improves efficiency.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 2,
+     "seconds": 6.25
+    },
+    {
+     "id": "L08-1",
+     "question": "What is the self parameter?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "The self parameter is a reference to the instance of the class being used."
+     ],
+     "dropped": [
+      "It allows the method to access and modify the attributes of that specific instance."
+     ],
+     "raw": "The self parameter is a reference to the instance of the class being used. It allows the method to access and modify the attributes of that specific instance.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 2.98
+    },
+    {
+     "id": "L08-2",
+     "question": "What does the __init__ method do?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "The __init__ method is a special method in a class that initializes the object's attributes when an instance is created.",
+      "It is used to set up the initial state of the object."
+     ],
+     "dropped": [],
+     "raw": "The __init__ method is a special method in a class that initializes the object's attributes when an instance is created. It is used to set up the initial state of the object.",
+     "cites_gold": false,
+     "citations": 2,
+     "citations_near_gold": 0,
+     "seconds": 3.58
+    },
+    {
+     "id": "L08-3",
+     "question": "How do I control what gets printed when I print my own object?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "To control what gets printed when you print your own object, you need to define a special method called `__str__` in your class.",
+      "This method specifies the behavior of the `print` statement when applied to your object."
+     ],
+     "dropped": [],
+     "raw": "To control what gets printed when you print your own object, you need to define a special method called `__str__` in your class. This method specifies the behavior of the `print` statement when applied to your object.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 1,
+     "seconds": 5.86
+    },
+    {
+     "id": "L08-4",
+     "question": "How can I make the plus sign work on my own class?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "To make the plus sign work on your own class, you need to implement the `__add__` special method in your class.",
+      "This method defines how two instances of your class should be added together."
+     ],
+     "dropped": [],
+     "raw": "To make the plus sign work on your own class, you need to implement the `__add__` special method in your class. This method defines how two instances of your class should be added together.",
+     "cites_gold": false,
+     "citations": 2,
+     "citations_near_gold": 0,
+     "seconds": 6.33
+    },
+    {
+     "id": "L10-1",
+     "question": "Why not just time a program with a clock to judge how efficient it is?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Timing a a program with a clock can provide a sense of efficiency, but it is not reliable due to variability in measurement and the influence of implementation details."
+     ],
+     "dropped": [],
+     "raw": "Timing a a program with a clock can provide a sense of efficiency, but it is not reliable due to variability in measurement and the influence of implementation details.",
+     "cites_gold": false,
+     "citations": 1,
+     "citations_near_gold": 0,
+     "seconds": 4.64
+    },
+    {
+     "id": "L10-2",
+     "question": "What does big O notation describe?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Big O notation describes the growth rate of an algorithm's runtime relative to the size of the input.",
+      "It focuses on the worst-case scenario and measures how quickly the algorithm's execution time increases as the input size grows."
+     ],
+     "dropped": [],
+     "raw": "Big O notation describes the growth rate of an algorithm's runtime relative to the size of the input. It focuses on the worst-case scenario and measures how quickly the algorithm's execution time increases as the input size grows.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 1,
+     "seconds": 6.27
+    },
+    {
+     "id": "L10-3",
+     "question": "Which terms can I drop when working out the order of growth?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "When working out the order of growth, you can drop additive constants and lower-order terms because they become insignificant as the input size grows."
+     ],
+     "dropped": [],
+     "raw": "When working out the order of growth, you can drop additive constants and lower-order terms because they become insignificant as the input size grows.",
+     "cites_gold": false,
+     "citations": 1,
+     "citations_near_gold": 0,
+     "seconds": 4.84
+    },
+    {
+     "id": "L12-1",
+     "question": "Is it worth sorting a list before searching it?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Yes, it is worth sorting a list before searching it if the search is logarithmic, as it can lead to faster performance.",
+      "Sorting once and then searching log n is more efficient than searching linearly each time."
+     ],
+     "dropped": [],
+     "raw": "Yes, it is worth sorting a list before searching it if the search is logarithmic, as it can lead to faster performance. Sorting once and then searching log n is more efficient than searching linearly each time.",
+     "cites_gold": true,
+     "citations": 2,
+     "citations_near_gold": 2,
+     "seconds": 6.48
+    },
+    {
+     "id": "L12-2",
+     "question": "How does merge sort combine two sorted halves?",
+     "answerable": true,
+     "answered": true,
+     "claims": [
+      "Merge sort combines two sorted halves by merging them into a single sorted list by comparing elements from each half and adding the smaller element to the result list."
+     ],
+     "dropped": [],
+     "raw": "Merge sort combines two sorted halves by merging them into a single sorted list by comparing elements from each half and adding the smaller element to the result list.",
+     "cites_gold": true,
+     "citations": 1,
+     "citations_near_gold": 1,
+     "seconds": 3.43
+    },
+    {
+     "id": "L12-3",
+     "question": "What is the worst way to sort a deck of cards?",
+     "answerable": true,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "NOT_FOUND",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 0.63
+    },
+    {
+     "id": "none-test-1",
+     "question": "How do I run code on several threads at once?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "NOT_FOUND",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 1.11
+    },
+    {
+     "id": "none-test-2",
+     "question": "How do I style a web page with CSS?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 0.06
+    },
+    {
+     "id": "none-test-3",
+     "question": "What is a pointer in C?",
+     "answerable": false,
+     "answered": true,
+     "claims": [
+      "A pointer in C is a variable that holds the memory address of another variable."
+     ],
+     "dropped": [],
+     "raw": "A pointer in C is a variable that holds the memory address of another variable.",
+     "cites_gold": false,
+     "citations": 1,
+     "citations_near_gold": 0,
+     "seconds": 3.65
+    },
+    {
+     "id": "none-test-4",
+     "question": "How do I deploy an app with Docker?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 0.06
+    },
+    {
+     "id": "none-test-5",
+     "question": "How does public key encryption work?",
+     "answerable": false,
+     "answered": false,
+     "claims": [],
+     "dropped": [],
+     "raw": "",
+     "cites_gold": false,
+     "citations": 0,
+     "citations_near_gold": 0,
+     "seconds": 0.06
+    }
+   ]
+  }
+ }
+}

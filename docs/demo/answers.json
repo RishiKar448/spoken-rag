@@ -1,0 +1,90 @@
+[
+ {
+  "question": "What is the difference between a list and a tuple?",
+  "claims": [
+   {
+    "text": "A list is mutable, meaning its elements can be changed, while a tuple is immutable, meaning its elements cannot be changed.",
+    "source": {
+     "episode": "mit60001f16-06",
+     "start": 66.57,
+     "end": 75.39,
+     "text": "And the key difference between the two of them was that tuples were immutable, meaning you could not change them. Lists were mutable. They could be changed or mutated."
+    }
+   }
+  ]
+ },
+ {
+  "question": "Why does changing one list sometimes change another one?",
+  "claims": [
+   {
+    "text": "Changing one list can affect another because they share the same memory object, so modifications to one list are visible in all variables pointing to the same object.",
+    "source": {
+     "episode": "mit60001f16-05",
+     "start": 1872.77,
+     "end": 1895.91,
+     "text": "And if you have more than one variable that points to the same object in memory, if that object in memory is changed, then when you access it through any one of these variables, they're all going to give you the changed object value. OK. So the key phrase to keep in mind when you're dealing with lists is what side effects could happen, right?"
+    }
+   }
+  ]
+ },
+ {
+  "question": "How does bisection search find a square root so quickly?",
+  "claims": [
+   {
+    "text": "Bisection search finds a square root quickly by repeatedly narrowing down the possible values between two boundaries, halving the search space each time, and eliminating half the guesses.",
+    "source": {
+     "episode": "mit60001f16-03",
+     "start": 2397.87,
+     "end": 2416.34,
+     "text": "Then we're going to choose and look in the remaining interval, eliminate half the guesses, and so on and so on. So then this is the code for bisection search. Also looks intimidating, but it's not so bad."
+    }
+   }
+  ]
+ },
+ {
+  "question": "What is a base case in recursion?",
+  "claims": [
+   {
+    "text": "A base case in recursion is the simplest version of a problem that can be solved directly without further recursion.",
+    "source": {
+     "episode": "mit60001f16-06",
+     "start": 310.48,
+     "end": 327.12,
+     "text": "And so what we're going to do is avoid infinite recursion by ensuring that we have at least one or more base cases that are easy to solve. And then the basic idea is I just want to solve the same problem on some simpler input with the idea of using that solution to solve the larger problem. OK, let's look at an example."
+    }
+   }
+  ]
+ },
+ {
+  "question": "What does the break statement do?",
+  "claims": [
+   {
+    "text": "The break statement exits the innermost loop it is in.",
+    "source": {
+     "episode": "mit60001f16-02",
+     "start": 2450.82,
+     "end": 2461.93,
+     "text": "Maybe there's a condition inside there where you just want to exit the loop early. Inside the while loop, maybe you want to exit the loop before the condition becomes false. So that's where the break statement comes in."
+    }
+   }
+  ]
+ },
+ {
+  "question": "What does self mean in a Python class?",
+  "claims": [
+   {
+    "text": "In Python, `self` is a reference to the instance of the class being created, allowing the method to access and modify the object's attributes and behaviors.",
+    "source": {
+     "episode": "mit60001f16-09",
+     "start": 577.63,
+     "end": 591.66,
+     "text": "And this init was the special method that told Python how to create an object. Inside the parentheses, remember, we have the self, which is a variable that we use to refer to any instance of the class. We don't have a particular instance in mind."
+    }
+   }
+  ]
+ },
+ {
+  "question": "How do I train a neural network in PyTorch?",
+  "claims": []
+ }
+]

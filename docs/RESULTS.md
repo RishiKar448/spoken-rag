@@ -16,7 +16,7 @@ Commands: `uv run spokenrag ingest mit6006f11-02 --no-diarize`, `uv run spokenra
 `uv run spokenrag slides mit60001f16-01`. On the first ASR run (mit6006f11-01) the model download happened inside the
 timer, so that run's 8x is not a valid measurement and was replaced.
 
-## Slide detection (M1b)
+## Slide detection
 
 **Lecture:** MIT 6.0001 F16 lecture 1 (n = 1 lecture so far; tuned and measured on the same lecture,
 so these are **development** numbers, not held-out ones).
@@ -35,12 +35,64 @@ so these are **development** numbers, not held-out ones).
 | Chunks with slide text attached | 40 / 41 |
 
 OCR quality is not measured yet. By eye, words are right but spaces are often missing at 1x
-("whatiscomputation"); 2x upscaling restores most of them (see DECISIONS). A CER eval against the deck
-PDF's text layer is planned (PLAN M1b).
+("whatiscomputation"); 2x upscaling restores most of them. A CER eval against the deck
+PDF's text layer is planned.
 
-## ASR accuracy (M1)
-None measured yet. OCW publishes a human transcript PDF for each 6.0001 lecture (16 pages for lecture 1),
-which can be the WER reference.
+## Search (2026-12-19)
 
-## Retrieval and answer quality (M2+)
-None measured yet.
+**Data:** 12 lectures of MIT 6.0001 F16, 553 passages, 411 slides.
+**Questions:** 44 answerable (22 dev from odd-numbered lectures, 22 test from even-numbered ones), in
+`eval/questions.json`. They were written from the course topics before looking at the transcripts (commit 1ea144c).
+**Answer key:** time spans. For each question the top 3 results of keyword and meaning search, with and without slide
+text, were pooled and judged, plus some neighbouring passages. Correct moments that no method returned may be
+missing. The questions and key were written with an AI assistant (Claude) and not checked by a second person.
+**Command:** `uv run spokenrag eval` (code at commit 9038ebd). The 95% intervals are bootstrapped over questions.
+
+| Test split (n = 22) | Slide text | hit@1 | hit@3 | hit@5 (95% CI) | MRR@10 |
+|---|---|---|---|---|---|
+| BM25 (keywords) | no | 0.36 | 0.73 | 0.86 (0.73-1.00) | 0.55 |
+| Dense (bge-small) | no | 0.73 | 0.91 | 0.95 (0.86-1.00) | 0.81 |
+| Hybrid | no | 0.59 | 0.91 | 0.91 (0.77-1.00) | 0.75 |
+| BM25 (keywords) | yes | 0.64 | 0.82 | 0.82 (0.64-0.95) | 0.73 |
+| Dense (bge-small) | yes | 0.64 | 0.91 | 0.95 (0.86-1.00) | 0.78 |
+| **Hybrid (used)** | yes | 0.68 | 0.91 | **0.95 (0.86-1.00)** | 0.80 |
+
+| Dev split (n = 22) | Slide text | hit@1 | hit@5 | MRR@10 |
+|---|---|---|---|---|
+| BM25 | yes | 0.73 | 0.91 | 0.80 |
+| Dense | yes | 0.82 | 1.00 | 0.89 |
+| **Hybrid (used)** | yes | 0.86 | 1.00 | 0.90 |
+
+**What this shows.** Meaning search beats keywords alone. Hybrid and dense are too close to separate with 22 questions;
+hybrid was kept because it led on dev. Slide text helped keyword search rank the right passage first (0.36 to 0.64 on
+test) but made no clear difference to hybrid. The one hybrid miss on test is "Why does every recursive function need a
+base case?": base cases come up throughout lecture 6, and the passages that explain why rank lower.
+
+## Answers (2026-12-19)
+
+Top 5 hybrid passages, Qwen3-1.7B in half precision on an RTX 4050 Laptop (6 GB), greedy decoding.
+**Command:** `uv run spokenrag eval --answers` (commit 9038ebd). Every answer is in `results/eval.json`.
+
+| | Dev | Test |
+|---|---|---|
+| Answerable questions that got an answer | 21 / 22 | 21 / 22 |
+| ...with a citation within 15 s of a moment in the answer key | 18 / 22 | 14 / 22 |
+| Off-topic questions refused | 5 / 5 | 4 / 5 |
+| Written sentences kept / removed | 25 / 8 | 31 / 3 |
+| Time per question, median / 95th percentile | 3.2 s / 5.1 s | 4.1 s / 6.4 s |
+
+**First version, replaced.** The LLM was asked to write its own [n] citations, and a word-overlap rule removed
+unsupported sentences. On test it answered 12 / 22, cited a marked moment in 10 / 22 and refused 3 / 5. The model often
+put one citation after several sentences, or cited the wrong number, so correct answers were thrown away. Now code picks
+the citation by embedding similarity. Its two thresholds were set on dev, but the first version's test answers had
+already been read by then, so the test column is not fully untouched.
+
+**Known failures**
+- "What is a pointer in C?" was answered. The lectures mention pointers inside lists, so it looks on topic.
+- Similarity is not proof. "Dictionaries also support storing multiple values under the same key, which is not possible
+  with lists" passed the check and is misleading. Another answer added a garbage-collector detail the cited lecture moment does not mention.
+- Of the 7 test answers without a marked citation, 1 has no answer at all. Some of the other 6 cite a moment that is on
+  topic but doesn't explain the point; others cite a reasonable moment missing from the key. They are counted as misses.
+
+## Not measured yet
+Speech-to-text word error rate, slide OCR accuracy, and speaker attribution.
