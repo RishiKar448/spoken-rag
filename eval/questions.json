@@ -1,0 +1,326 @@
+[
+ {
+  "id": "L01-1",
+  "split": "dev",
+  "question": "What's the difference between declarative and imperative knowledge?",
+  "gold": []
+ },
+ {
+  "id": "L01-2",
+  "split": "dev",
+  "question": "What can a stored program computer do that a fixed program machine can't?",
+  "gold": []
+ },
+ {
+  "id": "L01-3",
+  "split": "dev",
+  "question": "How is a syntax error different from a program that runs but means the wrong thing?",
+  "gold": []
+ },
+ {
+  "id": "L01-4",
+  "split": "dev",
+  "question": "What happens to the old value when I assign a new value to a variable?",
+  "gold": []
+ },
+ {
+  "id": "L02-1",
+  "split": "test",
+  "question": "How does Python know which lines belong inside an if block?",
+  "gold": []
+ },
+ {
+  "id": "L02-2",
+  "split": "test",
+  "question": "When should I pick a while loop over a for loop?",
+  "gold": []
+ },
+ {
+  "id": "L02-3",
+  "split": "test",
+  "question": "What does the break statement do inside nested loops?",
+  "gold": []
+ },
+ {
+  "id": "L02-4",
+  "split": "test",
+  "question": "How do I get text typed by the user and turn it into a number?",
+  "gold": []
+ },
+ {
+  "id": "L03-1",
+  "split": "dev",
+  "question": "Can I change a single letter of a string in place?",
+  "gold": []
+ },
+ {
+  "id": "L03-2",
+  "split": "dev",
+  "question": "How does guess and check find a cube root?",
+  "gold": []
+ },
+ {
+  "id": "L03-3",
+  "split": "dev",
+  "question": "Why might an approximation loop skip past the answer and never stop?",
+  "gold": []
+ },
+ {
+  "id": "L03-4",
+  "split": "dev",
+  "question": "Why is halving the search range so much faster than stepping through guesses?",
+  "gold": []
+ },
+ {
+  "id": "L04-1",
+  "split": "test",
+  "question": "What is the projector analogy for hiding implementation details?",
+  "gold": []
+ },
+ {
+  "id": "L04-2",
+  "split": "test",
+  "question": "What does a function give back if I forget the return statement?",
+  "gold": []
+ },
+ {
+  "id": "L04-3",
+  "split": "test",
+  "question": "What is a docstring or specification for?",
+  "gold": []
+ },
+ {
+  "id": "L04-4",
+  "split": "test",
+  "question": "Can a function read a variable that was defined outside it?",
+  "gold": []
+ },
+ {
+  "id": "L05-1",
+  "split": "dev",
+  "question": "How can I swap two variables without a temporary one?",
+  "gold": []
+ },
+ {
+  "id": "L05-2",
+  "split": "dev",
+  "question": "If two names point to the same list, what happens when I change it through one of them?",
+  "gold": []
+ },
+ {
+  "id": "L05-3",
+  "split": "dev",
+  "question": "How do I make a separate copy of a list?",
+  "gold": []
+ },
+ {
+  "id": "L05-4",
+  "split": "dev",
+  "question": "Why is it dangerous to remove items from a list while looping over it?",
+  "gold": []
+ },
+ {
+  "id": "L06-1",
+  "split": "test",
+  "question": "How do you solve Towers of Hanoi?",
+  "gold": []
+ },
+ {
+  "id": "L06-2",
+  "split": "test",
+  "question": "Why does every recursive function need a base case?",
+  "gold": []
+ },
+ {
+  "id": "L06-3",
+  "split": "test",
+  "question": "What types are allowed as dictionary keys?",
+  "gold": []
+ },
+ {
+  "id": "L06-4",
+  "split": "test",
+  "question": "How can storing earlier results speed up Fibonacci?",
+  "gold": []
+ },
+ {
+  "id": "L07-1",
+  "split": "dev",
+  "question": "What's the difference between black box and glass box testing?",
+  "gold": []
+ },
+ {
+  "id": "L07-2",
+  "split": "dev",
+  "question": "How do I handle bad user input without crashing the program?",
+  "gold": []
+ },
+ {
+  "id": "L07-3",
+  "split": "dev",
+  "question": "When would I use an assert statement?",
+  "gold": []
+ },
+ {
+  "id": "L07-4",
+  "split": "dev",
+  "question": "What is a good way to track down a bug using print statements?",
+  "gold": []
+ },
+ {
+  "id": "L08-1",
+  "split": "test",
+  "question": "What is the self parameter?",
+  "gold": []
+ },
+ {
+  "id": "L08-2",
+  "split": "test",
+  "question": "What does the __init__ method do?",
+  "gold": []
+ },
+ {
+  "id": "L08-3",
+  "split": "test",
+  "question": "How do I control what gets printed when I print my own object?",
+  "gold": []
+ },
+ {
+  "id": "L08-4",
+  "split": "test",
+  "question": "How can I make the plus sign work on my own class?",
+  "gold": []
+ },
+ {
+  "id": "L09-1",
+  "split": "dev",
+  "question": "Why should I use getter and setter methods instead of touching attributes directly?",
+  "gold": []
+ },
+ {
+  "id": "L09-2",
+  "split": "dev",
+  "question": "How does a subclass reuse or replace behaviour from its parent class?",
+  "gold": []
+ },
+ {
+  "id": "L09-3",
+  "split": "dev",
+  "question": "What is a variable shared by all instances of a class good for?",
+  "gold": []
+ },
+ {
+  "id": "L10-1",
+  "split": "test",
+  "question": "Why not just time a program with a clock to judge how efficient it is?",
+  "gold": []
+ },
+ {
+  "id": "L10-2",
+  "split": "test",
+  "question": "What does big O notation describe?",
+  "gold": []
+ },
+ {
+  "id": "L10-3",
+  "split": "test",
+  "question": "Which terms can I drop when working out the order of growth?",
+  "gold": []
+ },
+ {
+  "id": "L11-1",
+  "split": "dev",
+  "question": "Why is bisection search on a sorted list logarithmic?",
+  "gold": []
+ },
+ {
+  "id": "L11-2",
+  "split": "dev",
+  "question": "Why is the naive recursive Fibonacci exponential?",
+  "gold": []
+ },
+ {
+  "id": "L11-3",
+  "split": "dev",
+  "question": "How many subsets does a set have, and what does that mean for running time?",
+  "gold": []
+ },
+ {
+  "id": "L12-1",
+  "split": "test",
+  "question": "Is it worth sorting a list before searching it?",
+  "gold": []
+ },
+ {
+  "id": "L12-2",
+  "split": "test",
+  "question": "How does merge sort combine two sorted halves?",
+  "gold": []
+ },
+ {
+  "id": "L12-3",
+  "split": "test",
+  "question": "What is the worst way to sort a deck of cards?",
+  "gold": []
+ },
+ {
+  "id": "none-dev-1",
+  "split": "dev",
+  "question": "How do I train a neural network in PyTorch?",
+  "gold": []
+ },
+ {
+  "id": "none-dev-2",
+  "split": "dev",
+  "question": "How do I write a SQL join?",
+  "gold": []
+ },
+ {
+  "id": "none-dev-3",
+  "split": "dev",
+  "question": "What does a Python decorator do?",
+  "gold": []
+ },
+ {
+  "id": "none-dev-4",
+  "split": "dev",
+  "question": "How do I undo a commit in git?",
+  "gold": []
+ },
+ {
+  "id": "none-dev-5",
+  "split": "dev",
+  "question": "What is the difference between TCP and UDP?",
+  "gold": []
+ },
+ {
+  "id": "none-test-1",
+  "split": "test",
+  "question": "How do I run code on several threads at once?",
+  "gold": []
+ },
+ {
+  "id": "none-test-2",
+  "split": "test",
+  "question": "How do I style a web page with CSS?",
+  "gold": []
+ },
+ {
+  "id": "none-test-3",
+  "split": "test",
+  "question": "What is a pointer in C?",
+  "gold": []
+ },
+ {
+  "id": "none-test-4",
+  "split": "test",
+  "question": "How do I deploy an app with Docker?",
+  "gold": []
+ },
+ {
+  "id": "none-test-5",
+  "split": "test",
+  "question": "How does public key encryption work?",
+  "gold": []
+ }
+]
